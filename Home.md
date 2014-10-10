@@ -1,5 +1,5 @@
 # BASH.helpers WIKI
 
-[[go]]
-[[timer]]
+* [[GO - directory shortcuts|go]]
+* [[TIMER - Track your spend time|timer]]
 
