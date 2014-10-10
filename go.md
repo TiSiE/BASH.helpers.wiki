@@ -1,6 +1,7 @@
-## go
-
 "go" is a bash function that creates and manages directory shortcuts.
+
+Its purpose is to be able to quickly navigate to often used directories without
+Defining aliases each time in your .bashrc 
 
 ### Installation
 
